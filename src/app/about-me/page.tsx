@@ -98,8 +98,7 @@ export default function AboutPage() {
               Photography
             </h2>
             <p className="text-sm text-neutral-500">
-              A selection of underwater and nature photographs. Click any image to view in fullscreen.
-            </p>
+              Beyond the Code ❤️.            </p>
           </div>
 
           {/* Gallery Grid */}

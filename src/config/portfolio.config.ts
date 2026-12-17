@@ -12,7 +12,7 @@
  * - profileConfig: Name, avatar, bio tagline, resume link, socials
  * - employmentConfig: List of companies/roles (used in Home & Employment pages)
  * - projectsConfig: List of projects (used in Home & Projects pages)
- * - aboutConfig: Long-form bio, highlights, scuba/underwater photo gallery
+ * - aboutConfig: Beyond the Code ❤️.
  * - contactConfig: Email, payment options, and client portal info
  * - footerConfig: Footer links, copyright notice
  */
@@ -141,7 +141,7 @@ export const portfolioConfig: PortfolioConfig = {
 
     profile: {
         name: "Nisandu",
-        tagline: "Hi, I’m Nisandu, a software engineer with a focus on build level app performance.",
+        tagline: "Hi, I’m Nisandu, A software Engineer turn ideas into powerful digital experiences.",
         homeAvatar: "/images/homeAvatar.jpg",
         aboutAvatar: "/images/aboutAvatar.jpeg",
         resumeUrl: "/document/Nisandu_Gimhan_Resume.pdf",
@@ -178,9 +178,9 @@ export const portfolioConfig: PortfolioConfig = {
 
     projects: [
         {
-            "id": "Coconart",
-            "title": "Coconart",
-            "slug": "Coconart",
+            "id": "C_Art_Gallery",
+            "title": "C Art Gallery",
+            "slug": "C_Art_Gallery",
             "category": "Fintech Platform",
             "date": "Nov 2025 – Present",
             "description": "Art Gallery Platform.",
@@ -189,8 +189,8 @@ export const portfolioConfig: PortfolioConfig = {
             "fullContent": {
                 "overview": "Blockchain-Certified Fine Art Marketplace & Fintech Platform.",
                 "paragraphs": [
-                    "Coconart.io is a full-stack, enterprise-grade fine art marketplace designed to connect emerging and established artists with global collectors. It bridges the traditional physical art market with modern digital transparency by offering authenticated, certified artwork sales backed by blockchain provenance, automated escrow-like fulfillment, and high-performance visual discovery.",
-                    "Role - Full-Stack / Backend Software Engineer (Core Modules: Payments, Media Pipeline & Search Infrastructure)",
+                    "C Art Gallery is a fullstack, enterprise grade fine art marketplace designed to connect emerging and established artists with global collectors. It bridges the traditional physical art market with modern digital transparency by offering authenticated, certified artwork sales backed by blockchain provenance, automated escrow-like fulfillment, and high-performance visual discovery.",
+                    "Role - FullStack / Backend Software Engineer (Core Modules: Payments, Media Pipeline & Search Infrastructure)",
                     "Tech Stack:\n" +
                     "Backend: NestJS, TypeScript, PostgreSQL, Prisma ORM, EventEmitter2\n" +
                     "Fintech & Payments: Stripe API, PayHere API, Redis (Rate Caching), PostgreSQL Advisory Locks\n" +
@@ -407,10 +407,10 @@ export const portfolioConfig: PortfolioConfig = {
     about: {
         "heading": "Nisandu Gimhan",
         "paragraphs": [
-            "I\u2019d like to take you back to my childhood bedroom. Imagine a little boy sitting cross-legged on the floor with his action figures on one side and cereal boxes, paper towel rolls, and milk cartons on the other. That was me stitching together those recycled materials with masking tape to build bases and vehicles for my toys to take them on their next adventure. Fast-forwarding to today, that same resourcefulness and love of building things still exists, but in a different form.",
-            "I am currently an undergraduate student at the University of Colombo, pursuing a Bachelor of Information Technology (BIT) through the External Degree Programme. Alongside my studies, I work as an Associate Software Engineer at Helixz Solutions (Pvt) Ltd, where I continue to grow my technical skills and gain hands on industry experience.",
-            "Before joining Helixz Solutions, I completed a Diploma in Software Engineering at ICET, where I first learned Java, software engineering fundamentals, and application development. This experience helped me build a strong foundation in software engineering and develop a passion for creating reliable and meaningful software solutions.",
-            "In my current role, I contribute not only to software development but also to the design and preparation of technical documentation, including database design, API design, and UI/UX design. I enjoy understanding the bigger picture of a system, exploring different technologies, and turning ideas into practical solutions.",
+            "I\u2019d like to take you back to my childhood bedroom. Imagine a little boy sitting cross legged on the floor with his action figures on one side and cereal boxes, paper towel rolls and milk cartons on the other. That was me stitching together those recycled materials with masking tape to build bases and vehicles for my toys to take them on their next adventure. Fast forwarding to today that same resourcefulness and love of building things still exists but in a different form.",
+            "I am currently an undergraduate student at the University of Colombo, pursuing a Bachelor of Information Technology (BIT) through the External Degree Programme. Alongside my studies I work as an Associate Software Engineer at Helixz Solutions (Pvt) Ltd, where I continue to grow my technical skills and gain hands on industry experience.",
+            "Before joining Helixz Solutions, I completed a Diploma in Software Engineering at ICET, where I first learned Java, software engineering fundamentals and application development. This experience helped me build a strong foundation in software engineering and develop a passion for creating reliable and meaningful software solutions.",
+            "In my current role, I contribute not only to software development but also to the design and preparation of technical documentation, including database design, API design and UI/UX design. I enjoy understanding the bigger picture of a system, exploring different technologies and turning ideas into practical solutions.",
 
         ],
         "gallery": [
